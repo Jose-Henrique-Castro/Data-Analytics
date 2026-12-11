@@ -1,0 +1,5 @@
+.venv/ # . para deixar pasta oculta
+venv/ # precaucao 
+.env
+__pycache__/
+*.pyc
