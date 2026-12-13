@@ -14,7 +14,7 @@ def validar_aeroporto(codigo, nome, passageiros, capacidade, cidade):
         )
 
     try:
-        passageiros = int(passageiros)
+        passageiros = int(passageiros) # casting por garantia
         capacidade = int(capacidade)
         cidade = int(cidade)
 

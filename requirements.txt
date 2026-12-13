@@ -1,5 +1,5 @@
 
-# Refistrar dependencias
+# Registrar dependencias, bibliotecas utilizadas no projeto para instalacao individual
 
 psycopg==3.3.10
 psycopg-binary==3.3.10
